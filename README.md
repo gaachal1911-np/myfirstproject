@@ -1,4 +1,2 @@
 # myfirstproject
-My first repository
-<br>
-Author-Aachal Gupta
+My first repository of my first project
